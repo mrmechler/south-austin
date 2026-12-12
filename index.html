@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>South Austin Neighborhood Guide | SouthAustin.com</title>
-  <meta name="description" content="Explore South Austin neighborhoods, parks, homes and everyday local life. Call or text a real Austin real estate professional—no contact form required.">
+  <title>South Austin Local Guide | Businesses, Neighborhoods &amp; Homes | SouthAustin.com</title>
+  <meta name="description" content="Discover South Austin businesses, local places, neighborhoods, parks and homes. Explore the local directory or inquire about business partnerships.">
   <meta name="theme-color" content="#f3eee5">
-  <meta property="og:title" content="South Austin — Find the part that feels like yours">
+  <meta property="og:title" content="SouthAustin.com — South of the river. Close to the soul.">
   <meta property="og:description" content="A local guide to South Austin neighborhoods, homes, parks, patios and everyday places.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://southaustin.com/">
@@ -1026,6 +1026,27 @@
       html { scroll-behavior: auto; }
       *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
     }
+  
+    .directory-section {background:var(--white);scroll-margin-top:90px}
+    .directory-tools {display:grid;grid-template-columns:auto minmax(0,1fr) auto minmax(0,.65fr);align-items:center;gap:1rem;border-bottom:1px solid var(--line);padding-bottom:1.3rem}
+    .directory-tools label {font-size:.78rem;font-weight:700}
+    .directory-tools input,.directory-tools select {min-width:0;width:100%;padding:.8rem;border:1px solid var(--line);border-radius:0;background:var(--paper);color:var(--ink);font:inherit}
+    .directory-count,.directory-note {font-size:.85rem;color:var(--muted)}
+    .directory-entry {display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.2rem 0;border-top:1px solid var(--line)}
+    .directory-entry[hidden] {display:none}
+    .directory-entry h3,.partner-offers h3 {font-family:var(--serif);font-weight:400;font-size:clamp(1.7rem,3vw,2.6rem);line-height:1.1;margin:.2rem 0}
+    .directory-entry p {margin:.25rem 0;font-size:.88rem}
+    .directory-area {color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:.7rem!important}
+    .directory-links {display:flex;gap:1rem;flex-wrap:wrap;font-size:.82rem;font-weight:700}
+    .directory-note {margin:1.5rem 0}
+    .partnership-section {background:var(--paper-2);scroll-margin-top:90px}
+    .partner-offers {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem}
+    .partner-offers>div {border-top:1px solid var(--line);padding:1.3rem 0}
+    .partner-offers p,.partner-note {font-size:.9rem;color:var(--muted)}
+    .partner-offers a {font-weight:700;font-size:.9rem}
+    .site-footer .business-wordmark {font-size:1.4rem;font-weight:700;text-decoration:none}
+    @media(max-width:760px){.directory-tools{grid-template-columns:1fr;gap:.45rem}.directory-entry{align-items:flex-start;flex-direction:column}.partner-offers{grid-template-columns:1fr;gap:.4rem}}
+
   </style>
 </head>
 <body>
@@ -1039,9 +1060,9 @@
     <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
       <a href="#neighborhoods">Neighborhoods</a>
       <a href="#life">Local life</a>
-      <a href="#featured-business">Featured</a>
+      <a href="#directory">Local businesses</a>
       <a href="#homes">Homes</a>
-      <a href="#about">About</a>
+      <a href="#partners">For businesses</a>
     </nav>
 
     <div class="header-actions" aria-label="Contact Michael">
@@ -1055,11 +1076,11 @@
   <main id="main">
     <section class="hero" id="top">
       <div class="hero-copy">
-        <p class="eyebrow">A neighborhood guide for the south side</p>
+        <p class="eyebrow">South of the river. Close to the soul.</p>
         <h1>South <em>Austin</em></h1>
         <div class="hero-intro">
-          <p>Find the part that feels like yours. Explore the streets, homes, parks and everyday places that give South Austin its lived-in character.</p>
-          <a class="scroll-cue" href="#neighborhoods" aria-label="Explore neighborhoods">↓</a>
+          <p>Discover the places, people and properties that make South Austin unlike anywhere else.</p>
+          <a class="scroll-cue" href="#directory" aria-label="Explore local businesses">↓</a>
         </div>
       </div>
       <div class="hero-image">
@@ -1258,7 +1279,7 @@
     <section class="section business-spotlight" id="featured-business" aria-labelledby="featured-business-title">
       <div class="spotlight-layout">
         <div class="spotlight-copy">
-          <span class="featured-ribbon">Featured Business</span>
+          <span class="featured-ribbon">Editorial Spotlight</span>
           <h2 class="spotlight-title" id="featured-business-title">LeRoy and Lewis Barbecue</h2>
           <p class="spotlight-tagline">New School BBQ. Old School Service.</p>
           <p class="spotlight-description">What began as a food truck at Cosmic in 2017 now has a permanent home on Emerald Forest Drive. LeRoy and Lewis builds its menu around locally sourced Texas meats, inventive cuts and a full bar—without losing the counter-service ease that made it a South Austin favorite. The Michelin-starred restaurant proves great barbecue does not have to follow the usual script.</p>
@@ -1272,10 +1293,7 @@
               <small>Find it</small>
               <strong>5621 Emerald Forest Drive<br>Austin, TX 78745</strong>
             </div>
-            <div class="spotlight-fact">
-              <small>Hours</small>
-              <strong>Sun–Mon 11–9<br>Tue Closed<br>Wed–Thu 11–9<br>Fri–Sat 11–10</strong>
-            </div>
+            <div class="spotlight-fact"><small>Hours</small><strong>Check the restaurant website for current hours.</strong></div>
           </div>
 
           <div class="spotlight-actions">
@@ -1300,6 +1318,30 @@
       </div>
     </section>
 
+    <section class="section directory-section" id="directory" aria-labelledby="directory-title">
+<div class="section-head"><div><span class="section-kicker">Discover local</span><h2 class="section-title" id="directory-title">Spend it<br>south of the river.</h2></div><p class="section-copy">Find a place to eat, shop or spend the afternoon. Go straight to the people and businesses that make South Austin what it is.</p></div>
+<div class="directory-tools"><label for="directory-search">Search local places</label><input id="directory-search" type="search" placeholder="Try coffee, climbing or South Lamar" autocomplete="off"><label for="directory-category">Category</label><select id="directory-category"><option value="">All categories</option><option>Food &amp; drink</option><option>Shopping</option><option>Things to do</option></select></div>
+<p class="directory-count" id="directory-count" aria-live="polite">12 places</p>
+<div id="directory-list"><article class="directory-entry" data-category="Food &amp; drink"><div><p class="directory-area">Food &amp; drink · Emerald Forest</p><h3>LeRoy &amp; Lewis Barbecue</h3><p>Texas barbecue and a rotating selection of smoked meats.</p></div><div class="directory-links"><a data-directory-link href="https://leroyandlewisbbq.com/" target="_blank" rel="noopener">Website ↗</a><a data-directory-link href="https://www.google.com/maps/search/?api=1&amp;query=LeRoy%20%26%20Lewis%20Barbecue%20Emerald%20Forest%20Austin%20TX" target="_blank" rel="noopener">Directions ↗</a></div></article>
+<article class="directory-entry" data-category="Food &amp; drink"><div><p class="directory-area">Food &amp; drink · Menchaca</p><h3>Jo’s Coffee</h3><p>Coffee, breakfast tacos and a drive-through.</p></div><div class="directory-links"><a data-directory-link href="https://www.joscoffee.com/southaustin" target="_blank" rel="noopener">Website ↗</a><a data-directory-link href="https://www.google.com/maps/search/?api=1&amp;query=Jo%E2%80%99s%20Coffee%20Menchaca%20Austin%20TX" target="_blank" rel="noopener">Directions ↗</a></div></article>
+<article class="directory-entry" data-category="Food &amp; drink"><div><p class="directory-area">Food &amp; drink · South Austin</p><h3>Radio South</h3><p>Coffee, drinks and food trucks.</p></div><div class="directory-links"><a data-directory-link href="https://radiocoffeeandbeer.com/radio-south" target="_blank" rel="noopener">Website ↗</a><a data-directory-link href="https://www.google.com/maps/search/?api=1&amp;query=Radio%20South%20South%20Austin%20Austin%20TX" target="_blank" rel="noopener">Directions ↗</a></div></article>
+<article class="directory-entry" data-category="Food &amp; drink"><div><p class="directory-area">Food &amp; drink · Pickle Road</p><h3>Cosmic Pickle</h3><p>Coffee, drinks and garden seating.</p></div><div class="directory-links"><a data-directory-link href="https://cosmichospitalitygroup.com/south-austin/" target="_blank" rel="noopener">Website ↗</a><a data-directory-link href="https://www.google.com/maps/search/?api=1&amp;query=Cosmic%20Pickle%20Pickle%20Road%20Austin%20TX" target="_blank" rel="noopener">Directions ↗</a></div></article>
+<article class="directory-entry" data-category="Food &amp; drink"><div><p class="directory-area">Food &amp; drink · Southeast Austin</p><h3>Meanwhile Brewing</h3><p>Taproom, food trucks and outdoor gathering space.</p></div><div class="directory-links"><a data-directory-link href="https://www.meanwhilebeer.com/taproom" target="_blank" rel="noopener">Website ↗</a><a data-directory-link href="https://www.google.com/maps/search/?api=1&amp;query=Meanwhile%20Brewing%20Southeast%20Austin%20Austin%20TX" target="_blank" rel="noopener">Directions ↗</a></div></article>
+<article class="directory-entry" data-category="Food &amp; drink"><div><p class="directory-area">Food &amp; drink · South Austin</p><h3>Vacancy Brewing</h3><p>Craft brewery and taproom with local events.</p></div><div class="directory-links"><a data-directory-link href="https://www.vacancybrewing.com/" target="_blank" rel="noopener">Website ↗</a><a data-directory-link href="https://www.google.com/maps/search/?api=1&amp;query=Vacancy%20Brewing%20South%20Austin%20Austin%20TX" target="_blank" rel="noopener">Directions ↗</a></div></article>
+<article class="directory-entry" data-category="Shopping"><div><p class="directory-area">Shopping · 78745</p><h3>Reverie Books</h3><p>Independent bookstore with new and used books.</p></div><div class="directory-links"><a data-directory-link href="https://reveriebooks.com/" target="_blank" rel="noopener">Website ↗</a><a data-directory-link href="https://www.google.com/maps/search/?api=1&amp;query=Reverie%20Books%2078745%20Austin%20TX" target="_blank" rel="noopener">Directions ↗</a></div></article>
+<article class="directory-entry" data-category="Shopping"><div><p class="directory-area">Shopping · West Oltorf</p><h3>Austin Pets Alive! Thrift South</h3><p>Resale shopping supporting animal rescue.</p></div><div class="directory-links"><a data-directory-link href="https://www.austinpetsalive.org/shop/thrift" target="_blank" rel="noopener">Website ↗</a><a data-directory-link href="https://www.google.com/maps/search/?api=1&amp;query=Austin%20Pets%20Alive!%20Thrift%20South%20West%20Oltorf%20Austin%20TX" target="_blank" rel="noopener">Directions ↗</a></div></article>
+<article class="directory-entry" data-category="Shopping"><div><p class="directory-area">Shopping · South Austin</p><h3>Austin Art Garage</h3><p>Artwork and prints by local artists.</p></div><div class="directory-links"><a data-directory-link href="https://austinartgarage.com/pages/events" target="_blank" rel="noopener">Website ↗</a><a data-directory-link href="https://www.google.com/maps/search/?api=1&amp;query=Austin%20Art%20Garage%20South%20Austin%20Austin%20TX" target="_blank" rel="noopener">Directions ↗</a></div></article>
+<article class="directory-entry" data-category="Things to do"><div><p class="directory-area">Things to do · South Lamar</p><h3>Bouldering Project Westgate</h3><p>Indoor climbing, yoga and fitness.</p></div><div class="directory-links"><a data-directory-link href="https://boulderingproject.com/location/westgate/" target="_blank" rel="noopener">Website ↗</a><a data-directory-link href="https://www.google.com/maps/search/?api=1&amp;query=Bouldering%20Project%20Westgate%20South%20Lamar%20Austin%20TX" target="_blank" rel="noopener">Directions ↗</a></div></article>
+<article class="directory-entry" data-category="Things to do"><div><p class="directory-area">Things to do · Brodie Lane</p><h3>The Art Garage</h3><p>Walk-in art projects and creative activities.</p></div><div class="directory-links"><a data-directory-link href="https://www.theartgarageaustin.com/walk-in-and-create" target="_blank" rel="noopener">Website ↗</a><a data-directory-link href="https://www.google.com/maps/search/?api=1&amp;query=The%20Art%20Garage%20Brodie%20Lane%20Austin%20TX" target="_blank" rel="noopener">Directions ↗</a></div></article>
+<article class="directory-entry" data-category="Things to do"><div><p class="directory-area">Things to do · Zilker</p><h3>Austin Nature &amp; Science Center</h3><p>City nature exhibits and educational activities.</p></div><div class="directory-links"><a data-directory-link href="https://www.austintexas.gov/parks/locations/austin-nature-and-science-center" target="_blank" rel="noopener">Website ↗</a><a data-directory-link href="https://www.google.com/maps/search/?api=1&amp;query=Austin%20Nature%20%26%20Science%20Center%20Zilker%20Austin%20TX" target="_blank" rel="noopener">Directions ↗</a></div></article></div><p id="directory-empty" hidden>No matching places. Try another search or category.</p>
+<p class="directory-note">Editorial listings, not paid endorsements or confirmed business partnerships. Visit each business directly for current hours, prices and availability.</p>
+<a class="action-link" href="mailto:mechler@gmail.com?subject=SouthAustin.com%20%7C%20Business%20Listing&amp;body=Business%20name%3A%0AWebsite%3A%0ASouth%20Austin%20location%3A%0ACategory%3A%0A">Suggest or list a business</a>
+</section>
+<section class="section partnership-section" id="partners" aria-labelledby="partners-title">
+<div class="section-head"><div><span class="section-kicker">For local businesses</span><h2 class="section-title" id="partners-title">Be part of<br>SouthAustin.com.</h2></div><p class="section-copy">We're inviting businesses south of the river to help shape a useful local destination. Tell us about your business, an upcoming event or a promotion you'd like to share.</p></div>
+<div class="partner-offers"><div><h3>Get discovered.</h3><p>Request a directory listing or update your existing information.</p><a href="mailto:mechler@gmail.com?subject=SouthAustin.com%20%7C%20Business%20Listing&amp;body=Business%20name%3A%0AWebsite%3A%0ASouth%20Austin%20location%3A%0ACategory%3A%0A">Request a listing ↗</a></div><div><h3>Become a founding partner.</h3><p>Discuss paid features, promotional placements and sponsorship opportunities as the platform grows.</p><a href="mailto:mechler@gmail.com?subject=SouthAustin.com%20%7C%20Founding%20Business%20Partner&amp;body=Business%20name%3A%0AWebsite%3A%0ALocation%3A%0AWhat%20would%20you%20like%20to%20promote%3F%0A">Discuss sponsorship ↗</a></div><div><h3>Share what's happening.</h3><p>Send an event, opening or genuine offer for editorial consideration.</p><a href="mailto:mechler@gmail.com?subject=SouthAustin.com%20%7C%20Local%20News%20or%20Event&amp;body=Event%20or%20offer%3A%0ADate%20and%20location%3A%0APublic%20website%3A%0A">Submit an update ↗</a></div></div>
+<p class="partner-note">Paid placements will be identified as sponsored. Placement, pricing and terms are subject to agreement. No guaranteed traffic or leads.</p>
+</section>
     <section class="section homes-section" id="homes" aria-labelledby="homes-title">
       <div class="section-head">
         <div>
@@ -1308,7 +1350,7 @@
         </div>
         <p class="section-copy">South Austin's housing is layered. The right fit may be an untouched original, a careful remodel, newer construction or a lower-maintenance place close to everything.</p>
       </div>
-      <div class="home-types">
+      <p><a class="action-link primary" href="https://www.compass.com/see-it-first/agents/michael-mechler/?utm_source=SouthAustin.com&amp;utm_medium=referral&amp;utm_campaign=south_austin">Explore South Austin Real Estate</a></p><div class="home-types">
         <article class="home-type"><span>01</span><h3>Classic ranch</h3><p>Single-story plans, usable yards and established streets with decades of shade.</p></article>
         <article class="home-type"><span>02</span><h3>Updated original</h3><p>Older bones with modern kitchens, opened living areas and improvements that preserve character.</p></article>
         <article class="home-type"><span>03</span><h3>New infill</h3><p>Contemporary layouts and newer systems, often on compact lots within older neighborhoods.</p></article>
@@ -1340,7 +1382,7 @@
         <p>SouthAustin.com is designed to be useful before you are ready to talk. When a question comes up, the call and text buttons connect directly to Michael.</p>
         <div class="about-meta">
           <div><small>Role</small><strong>Broker Associate</strong></div>
-          <div><small>Brokerage</small><strong>Douglas Elliman Real Estate</strong></div>
+          <div><small>Brokerage</small><strong>Compass RE Texas, LLC</strong></div>
           <div><small>Direct</small><strong>(512) YES-2-OWN</strong></div>
           <div><small>Experience</small><strong>Austin real estate since 2013</strong></div>
         </div>
@@ -1351,9 +1393,7 @@
   <footer class="site-footer">
     <div class="footer-main">
       <div class="footer-brand">
-        <a class="footer-logo-link" href="https://www.elliman.com/" target="_blank" rel="noopener" aria-label="Douglas Elliman Real Estate">
-          <img class="footer-logo" src="assets/douglas-elliman-white.png" alt="Douglas Elliman Real Estate">
-        </a>
+        <a class="business-wordmark" href="#top">SouthAustin.com</a>
         <p class="footer-brand-copy">A local guide to South Austin neighborhoods, homes and the places that make this side of town feel like home.</p>
       </div>
 
@@ -1362,7 +1402,8 @@
         <nav aria-label="Footer explore navigation">
           <a href="#neighborhoods">Neighborhoods</a>
           <a href="#life">Local Life</a>
-          <a href="#featured-business">Featured Business</a>
+          <a href="#directory">Local Business Directory</a>
+          <a href="#partners">For Businesses</a>
           <a href="#homes">Homes</a>
         </nav>
       </div>
@@ -1385,8 +1426,8 @@
     </div>
 
     <div class="footer-bottom">
-      <p class="footer-credentials"><span>Michael Mechler, Broker Associate</span><span>Douglas Elliman Real Estate</span><span>Equal Housing Opportunity</span></p>
-      <p>© <span id="current-year">2026</span> SouthAustin.com</p>
+      <p class="footer-credentials"><span>Michael Mechler, Broker Associate</span><span>Compass RE Texas, LLC</span><span>Equal Housing Opportunity</span></p>
+      <p><a href="mailto:mechler@gmail.com?subject=SouthAustin.com%20%7C%20Strategic%20Partnership">Business, partnership &amp; acquisition inquiries</a></p><p>© <span id="current-year">2026</span> SouthAustin.com</p>
     </div>
   </footer>
 
@@ -1445,6 +1486,28 @@
         button.setAttribute('aria-label', `${open ? 'Hide' : 'Show'} details for ${card.querySelector('.card-title').textContent}`);
       });
     });
+  
+    const directorySearch=document.getElementById('directory-search');
+    const directoryCategory=document.getElementById('directory-category');
+    const directoryEntries=[...document.querySelectorAll('.directory-entry')];
+    function filterDirectory(){
+      const query=directorySearch.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      const category=directoryCategory.value;
+      let count=0;
+      directoryEntries.forEach(entry=>{
+        const match=(!category||entry.dataset.category===category)&&query.every(word=>entry.textContent.toLowerCase().includes(word));
+        entry.hidden=!match;
+        if(match) count++;
+      });
+      document.getElementById('directory-count').textContent=count+' '+(count===1?'place':'places');
+      document.getElementById('directory-empty').hidden=count!==0;
+    }
+    directorySearch.addEventListener('input',filterDirectory);
+    directoryCategory.addEventListener('change',filterDirectory);
+    document.querySelectorAll('[data-directory-link]').forEach(link=>link.addEventListener('click',()=>{
+      if(typeof window.gtag==='function') window.gtag('event','directory_outbound_click',{link_url:link.href,business:link.closest('.directory-entry').querySelector('h3').textContent});
+    }));
+
   </script>
 </body>
 </html>
